@@ -1,4 +1,3 @@
-# Methods
 
 The following methods are implemented:
 
